@@ -35,6 +35,7 @@ COMO SE EJECUTA
   Opciones (abrir una consola en esta carpeta y escribir):
     Asignacion.Carga.exe --fuente 1                 solo MOVILIDAD
     Asignacion.Carga.exe --fuente 2                 solo LEGAL
+    Asignacion.Carga.exe --fuente 3                 solo EXPERIENCIA (va a la tabla de MOVILIDAD)
     Asignacion.Carga.exe --fecha 2026-11-18         otro dia (formato yyyy-MM-dd)
     Asignacion.Carga.exe --fuente 1 --forzar        vuelve a cargar aunque ya estuviera cargado
     Asignacion.Carga.exe --sin-pausa                no espera tecla al final (para tareas programadas)
@@ -55,6 +56,7 @@ RESULTADO
   Historial en la base:
     EXEC ASIG.SP_CARGA @Accion = 'CONSULTAR_BITACORA', @IdFuente = 1;   -- MOVILIDAD
     EXEC ASIG.SP_CARGA @Accion = 'CONSULTAR_BITACORA', @IdFuente = 2;   -- LEGAL
+    EXEC ASIG.SP_CARGA @Accion = 'CONSULTAR_BITACORA', @IdFuente = 3;   -- EXPERIENCIA
 
 PREGUNTAS FRECUENTES
   * "Ya estaba cargado": se volvio a ejecutar el mismo dia; no se duplico nada.
